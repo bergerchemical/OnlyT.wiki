@@ -1,5 +1,10 @@
 Na tej stronie znajdują się krótkie instrukcje dotyczące korzystania z oprogramowania OnlyT jako licznika czasu trwania zebrań (w tym poszczególnych punktów). Oprogramowanie działa na Windows 10 i wymaga platformy .NET 4.7
 
 # Instalacja
-Pobierz i uruchom plik OnlyTSetup.exe. OnlyT nie instaluje systemowych bibliotek DLL, nie rejestruje plików ani nie komunikuje się z systemem. Po zakończeniu instalacji uruchom OnlyT ze skrótu na pulpicie lub menu Start systemu Windows.
+Pobierz i uruchom plik [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/releases/tag/1.1.0.58). OnlyT nie instaluje systemowych bibliotek DLL, nie rejestruje plików ani nie komunikuje się z systemem. Po zakończeniu instalacji uruchom OnlyT ze skrótu na pulpicie lub menu Start systemu Windows.
+
+#Konfiguracja
+Wybierz opcję Monitor w oknie Główne - służy do wyświetlania licznika na wyświetlaczu skierowanym w stronę mówcy.
+
+## W skrócie
 
