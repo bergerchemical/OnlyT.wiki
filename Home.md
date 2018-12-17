@@ -4,7 +4,8 @@ Na tej stronie znajdują się krótkie instrukcje dotyczące korzystania z oprog
 Pobierz i uruchom plik [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/releases/tag/1.1.0.58). OnlyT nie instaluje systemowych bibliotek DLL, nie rejestruje plików ani nie komunikuje się z systemem. Po zakończeniu instalacji uruchom OnlyT ze skrótu na pulpicie lub menu Start systemu Windows.
 
 #Konfiguracja
+## W skrócie
 Wybierz opcję Monitor w oknie Główne - służy do wyświetlania licznika na wyświetlaczu skierowanym w stronę mówcy.
 
-## W skrócie
+
 
