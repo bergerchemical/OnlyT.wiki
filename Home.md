@@ -7,5 +7,6 @@ Pobierz i uruchom plik [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/r
 ## W skrócie
 Wybierz opcję Monitor w oknie Główne - służy do wyświetlania licznika na wyświetlaczu skierowanym w stronę mówcy.
 
+## Szczegóły
 
 
