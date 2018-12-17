@@ -10,4 +10,4 @@ Wybierz opcję Monitor w oknie Główne - służy do wyświetlania licznika na w
 ## Szczegóły
 W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się aktualizować dokumentację i czasami mogę odnosić się do funkcji lub ustawień, które są dostępne tylko w przedpremierowej wersji oprogramowania.
 
-**Główna** => **Monitor** - wyświetla tylko listę wszystkich urządzeń wyświetlających podłączonych do komputera. Wybierz jedno urządzenie, tak aby okno czasomierza było widoczne dla mówcy. Ustaw "Brak", jeśli nie jest wymagany.
+**Główna** => **Monitor** - pokazuje listę wszystkich urządzeń wyświetlających podłączonych do komputera. Wybierz jedno z nich, tak aby okno czasomierza było widoczne dla mówcy. Ustaw "Brak", jeśli licznik nie jest wymagany.
