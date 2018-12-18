@@ -70,3 +70,13 @@ Adres URL zegara internetowego jest wyświetlany wraz z odpowiednim kodem QR.
 **Aplikacje zdalne** => **Adres IP** - tylko do odczytu (tylko w celach informacyjnych).
 
 **Aplikacje zdalne** => **Port** - tylko do odczytu (tylko w celach informacyjnych). Jeśli chcesz zmienić port, zobacz sekcję **Dostęp zdalny**.
+
+**Aplikacje zdalne** => **Kod dostępu** - wprowadź kod dostarczony przez klientów API (opcjonalnie).
+
+**Czas do rozpoczęcia** => **Monitor** - wybierz monitor, na którym chcesz odliczać 5 minut do rozpoczęcia spotkania. Jeśli korzystasz z aplikacji JW Library do odtwarzania multimediów, zaleca się, aby nie wyświetlać odliczania na głównych monitorach mediów. Jeśli jednak zdecydujesz się to zrobić, włącz "Tryb zgodności z JW Library". Przeczytaj sekcję Kompatybilność bibliotek JW Library.
+
+**Czas do rozpoczęcia** => **Położenie** - określ położenie na ekranie panelu odliczania czasu do rozpoczęcia zebrania (ma zastosowanie tylko wtedy, gdy poziom powiększenia jest mniejszy niż maks.).
+
+**Czas do rozpoczęcia** => **Powiększenie** - określ wielkość panelu odliczania czasu do rozpoczęcia zebrania.
+
+**Czas do rozpoczęcia** => **Pokaż ramkę** - zaznacz to pole, aby ustawić ramkę panelu odliczania czasu do rozpoczęcia zebrania (z ramką i stopniowanym tłem).
