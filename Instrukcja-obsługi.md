@@ -53,4 +53,4 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 **Okno stopera** => **Czas trwania porad** - określa jak długo ma trwać udzielanie porad po zakończonym punkcie (może to być przydatne dla przewodniczącego). Musi być włączona opcja "Czas po zakończeniu punktu" w trybie automatycznym.
 
 ## Dostęp zdalny
-OnlyT ma wbudowany serwer internetowy, który zapewnia zegar w przeglądarce internetowej (zazwyczaj na urządzeniu zdalnym), a także pozwala aplikacjom mobilnym kontrolować funkcje timera. Informacje na temat aplikacji do zdalnego sterowania Androidem i iOS są dostępne tutaj: https://www.facebook.com/RemoteForOnlyT/
+OnlyT ma wbudowany serwer internetowy, który synchronizuje zegar w przeglądarce internetowej (zazwyczaj na urządzeniu zdalnym), a także pozwala aplikacjom mobilnym kontrolować funkcje timera. Informacje na temat aplikacji do zdalnego sterowania Androidem i iOS są dostępne tutaj: 
