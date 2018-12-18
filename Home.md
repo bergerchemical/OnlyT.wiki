@@ -52,4 +52,4 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 
 **Okno stopera** => **Czas trwania porad** - określa jak długo ma trwać udzielanie porad po zakończonym punkcie (może to być przydatne dla przewodniczącego). Musi być włączona opcja "Czas po zakończeniu punktu" w trybie automatycznym.
 
-##Dostęp zdalny
+# Dostęp zdalny
