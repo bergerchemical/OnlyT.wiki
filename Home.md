@@ -32,4 +32,25 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 
 **Tryb automatyczny** => **Generuj raport pomiaru czasu** - zaznaczenie tej opcji spowoduje utworzenie raportu czasowego z przebiegu zebrania w formacie PDF. Raporty są przechowywane w folderze Documenty\OnlyT\TimingReports. Kliknij ikonę folderu, aby otworzyć folder w Eksploratorze plików systemu Windows. Raporty są generowane tylko w trybie "automatycznym" (obejmującym standardowe zebrania w tygodniu i w weekendy). OnlyT używa heurystyki do określenia, czy wartości czasowe odpowiadają wartościom rzeczywistego programowi zebrań, więc nie zdziw się, jeśli nie wygenerujesz raportu z testu! (Musi minąć co najmniej 105 min. czasu rzeczywistego aby raport został wygenerowany).
 
-[Dodatkowe inforamcje o tworzeniu raportów są tutaj](https://github.com/AntonyCorbett/OnlyT/wiki/Timing-Reports)
+[Dodatkowe informacje o tworzeniu raportów są tutaj](https://github.com/AntonyCorbett/OnlyT/wiki/Timing-Reports)
+
+**Dzwonek** => **Włączony** - zaznaczenie tej opcji włącza automatyczny dzwonek czasowy.
+
+**Bell** => **Głośność** - dostosuj głośność dzwonka timera. Źródłem dźwięku dzwonka jest plik o nazwie "bell.mp3", umieszczony w folderze programu (\Program Files (x86)\OnlyT). Możesz użyć innego pliku dzwonka zapisanego pod tą nazwą. Dźwięk jest wysyłany do domyślnego urządzenia odtwarzającego dźwięk Windows.
+
+**Okno stopera** => **Tryb pełnoekranowy** - wybierz elementy, które chcesz wyświetlić w oknie timera, podczas wyświetlania pełnoekranowego.
+
+**Okno stopera** => **Dzielenie ekranu** - użyj suwaka, aby dostosować szerokość panelu zegara w trybie timera. Jeśli ustawisz panel zegara na 100% szerokość, to stoper nigdy nie zostanie wyświetlony (możesz użyć tej funkcji do wyświetlenia standardowego zegara ściennego).
+
+**Okno stopera** => **Pokaż ramkę** - zaznacz to pole, aby obramować zegar (z ramką i stopniowanym tłem - wg upodobań)
+
+**Okno stopera** => **Pokaż godzinę pod stoperem** - zaznacz to pole, aby aktualną godzinę pod stoperem (zazwyczaj jest to używane tylko wtedy, gdy chcesz ukryć lewy panel zegara za pomocą suwaka podzielonego ekranu).
+
+**Okno stopera** => **Stoper/odliczanie czasu** - zaznacz to pole jeśli chcesz uruchomić stoper a nie odliczanie czasu. Ogólnie uważa się, że użycie stopera jest to trudniejsze, ponieważ nie ma wskazania czasu docelowego (co nie jest możliwe do zastosowania, jeśli stosowany jest czas adaptacyjny). Licznik czasu na zegarze sieciowym zawsze odlicza niezależnie od tego ustawienia.
+
+**Okno stopera** => **Pokaż sektor na zegarze analogowym** - zaznacz aby wyświetlić zielony sektor czasowy na zegarze analogowym. W przypadku przekroczenia czasu trwania punktu zostanie wyświetlony sektor czerwony.
+
+**Okno stopera** => **Pokaż wskaźnik myszy** - zaznacz aby pokazać wskaźnik myszy, gdy mysz znajduje się nad oknem czasomierza. Domyślnie jest wyłączona.
+
+**Okno stopera** => **Czas trwania porad** - określa jak długo ma trwać udzielanie porad po zakończonym punkcie (może to być przydatne dla przewodniczącego). Musi być włączona opcja "Czas po zakończeniu punktu" w trybie automatycznym.
+
