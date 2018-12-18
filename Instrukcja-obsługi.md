@@ -54,3 +54,19 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 
 ## Dostęp zdalny
 OnlyT ma wbudowany serwer internetowy, który synchronizuje zegar w przeglądarce internetowej (zazwyczaj na urządzeniu zdalnym), a także pozwala aplikacjom mobilnym kontrolować funkcje timera. Informacje na temat aplikacji do zdalnego sterowania Androidem i iOS są dostępne tutaj: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/) (jęz. angielski)
+
+**Dostęp zdalny** => **Port** - wybierz port nasłuchu dla OnlyT
+
+**Dostęp zdalny** => **Rezerwuj port** - kliknij ten przycisk, aby zarezerwować port po jego wybraniu. Wymagane uprawnienia administratora systemu.
+
+**Zegar internetowy** => **Włączony** - zaznacz to pole aby włączyć zegar internetowy. Licznik czasu można wyświetlić (np. na telefonie lub tablecie podłączonym do tej samej sieci, co komputer), przechodząc do http://[adres_ip]/index (gdzie "adres_ip" jest adresem IP komputera). Aby korzystać z tej funkcji, należy upewnić się, że komputer ma statyczny adres IP.
+
+Adres URL zegara internetowego jest wyświetlany wraz z odpowiednim kodem QR.
+
+**Aplikacje zdalne** => **Włączone** - zaznacz to pole aby umożliwić korzystanie z interfejsu API do sterowania funkcjami OnlyT (np. Uruchamianie i zatrzymywanie licznika czasu). Informacje na temat aplikacji do zdalnego sterowania Androidem i iOS są dostępne tutaj: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/) (jęz. angielski)
+
+**Aplikacje zdalne** => **Limitowane** - nakłada limit jednoczesnych połączeń API. Domyślnie włączone.
+
+**Aplikacje zdalne** => **Adres IP** - tylko do odczytu (tylko w celach informacyjnych).
+
+**Aplikacje zdalne** => **Port** - tylko do odczytu (tylko w celach informacyjnych). Jeśli chcesz zmienić port, zobacz sekcję **Dostęp zdalny**.
