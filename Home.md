@@ -30,9 +30,7 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 
 **Tryb automatyczny** => **Tryb zgodności z JW Library** - jeśli to pole jest zaznaczone, OnlyT podejmie próbę współpracy z aplikacją JW Library (i aplikacją JW Library Sign Language) w zakresie korzystania z wyświetlaczy. Zwykle jest to używane, jeśli chcesz pokazać licznik czasu spotkania na ekranie głównym mediów. W przypadku korzystania z tego trybu zaleca się, aby na monitorach multimedialnych był zwykły czarny pulpit systemu Windows. Zobacz także [Kompatybilność z bibliotekami JW Library](https://github.com/AntonyCorbett/OnlyT/wiki/JW-Library-Compatibility).
 
-**Tryb automatyczny** => **Generuj raport pomiaru czasu** - zaznaczenie tej opcji spowoduje utworzenie raportu czasowego z przebiegu zebrania w formacie PDF. Raporty są przechowywane w folderze Documenty\OnlyT\TimingReports. Kliknij ikonę folderu, aby otworzyć folder w Eksploratorze plików systemu Windows. Raporty są generowane tylko w trybie "automatycznym" (obejmującym standardowe zebrania w tygodniu i w weekendy). OnlyT używa heurystyki do określenia, czy wartości czasowe odpowiadają wartościom rzeczywistego programowi zebrań, więc nie zdziw się, jeśli nie wygenerujesz raportu z testu! (Musi minąć co najmniej 105 min. czasu rzeczywistego aby raport został wygenerowany).
-
-[Dodatkowe informacje o tworzeniu raportów są tutaj](https://github.com/AntonyCorbett/OnlyT/wiki/Timing-Reports)
+**Tryb automatyczny** => **Generuj raport pomiaru czasu** - zaznaczenie tej opcji spowoduje utworzenie raportu czasowego z przebiegu zebrania w formacie PDF. Raporty są przechowywane w folderze Documenty\OnlyT\TimingReports. Kliknij ikonę folderu, aby otworzyć folder w Eksploratorze plików systemu Windows. Raporty są generowane tylko w trybie "automatycznym" (obejmującym standardowe zebrania w tygodniu i w weekendy). OnlyT używa heurystyki do określenia, czy wartości czasowe odpowiadają wartościom rzeczywistego programowi zebrań, więc nie zdziw się, jeśli nie wygenerujesz raportu z testu! (Musi minąć co najmniej 105 min. czasu rzeczywistego aby raport został wygenerowany). [Dodatkowe informacje o tworzeniu raportów są tutaj](https://github.com/AntonyCorbett/OnlyT/wiki/Timing-Reports).
 
 **Dzwonek** => **Włączony** - zaznaczenie tej opcji włącza automatyczny dzwonek czasowy.
 
@@ -54,3 +52,4 @@ W tej sekcji szczegółowo opisano każde ustawienie. Zauważ, że staram się a
 
 **Okno stopera** => **Czas trwania porad** - określa jak długo ma trwać udzielanie porad po zakończonym punkcie (może to być przydatne dla przewodniczącego). Musi być włączona opcja "Czas po zakończeniu punktu" w trybie automatycznym.
 
+##Dostęp zdalny
