@@ -90,3 +90,28 @@ Adres URL zegara internetowego jest wyświetlany wraz z odpowiednim kodem QR.
 **Różne ustawienia** => **Poziom logowania** - umożliwia odpowiedni poziom rejestrowania (domyślnie jest to "Informacje"). OnlyT zapisuje niektóre informacje diagnostyczne do pliku w folderze Documenty\OnlyT\Logs. Może to być przydatne, jeśli napotkasz problemy. Podczas diagnozowania problemów należy używać tylko opcji "Szczegóły" i "Informacje diagnostyczne".
 
 **Różne ustawienia** => **Język** - pozwala na wybór języka interfejsu użytkownika. Po zmianie języka należy  zamknąć i ponownie uruchomić OnlyT.
+
+# Obsługa
+Uruchomienie i zatrzymanie zegara następuje za pomocą przycisku w oknie głównym. Po uruchomieniu zegara nie można zmienić czasu trwania pozycji, przejść do strony ustawień itp. Czas odlicza w sekundach od początkowego czasu trwania. Jeśli dzwonek jest włączony, ikona dzwonka jest wyświetlana na górze po lewej stronie zegara, a dzwonek włącza się automatycznie po upływie określonego czasu (ustawionego automatycznie na podstawie długości punktu). Możesz kliknąć ikonę dzwonka, aby ją włączyć lub wyłączyć.
+
+Kliknij przycisk Ustawienia na stronie głównej, aby wyświetlić stronę Ustawienia. Na stronie Ustawienia kliknij przycisk Wstecz, aby powrócić do strony głównej. Ustawienia są zapisywane automatycznie.
+
+Jeśli ustawiony jest ręczny tryb pracy użyj przycisków Zwiększ i Zmniejsz, aby zmodyfikować czas trwania z krokiem co 1 minutę. Użyj Ctrl-klik, aby modyfikować czas w 15-sekundowych przyrostach lub naciskając klawisz Shift z przyrostem 5-minutowym.
+
+Po zatrzymaniu stopera OnlyT automatycznie przygotowuje czas następnego punktu.
+
+Pamiętaj, że nie można zamknąć aplikacji, gdy zegar jest aktywny; musisz najpierw zatrzymać stoper.
+
+Zielony sektor wyświetlany na zegarze analogowym reprezentuje czas trwania bieżącego punktu. Gdy punkt trwa ponad 60 minut, zegar wyświetla tylko sektor dla ostatnich 60 minut rozmowy.
+
+#Opcje linii poleceń
+Możesz określić opcję wiersza poleceń "/id =", aby dołączyć unikalny identyfikator podczas zapisywania ustawień. Na przykład, jeśli dodasz "/id = Warwick" (bez cudzysłowów) do skrótu komputerowego OnlyT, (czyli uruchomisz aplikację poleceniem "OnlyT /id=Warwick") wszelkie utworzone ustawienia będą specyficzne dla skrótu "Warwick".
+
+Przełącznik "--nogpu" można zastosować wtedy, jeśli chcesz wyłączyć wszystkie akceleracje sprzętowe dla aplikacji OnlyT. Powinien być używany tylko wtedy, gdy główne okno nie wyświetla się poprawnie (bardzo rzadko sterownik karty graficznej jest niekompatybilny z aplikacjami Microsoft WPF).
+
+Jeśli chcesz wyłączyć przycisk "Ustawienia" zastosuj przełącznik "--nosettings". 
+
+Przełącznik "--nomutex" umożliwia uruchamianie wielu okien aplikacji, np. jeśli chcesz go używać jako zwykłego zegara na jednym monitorze i jako zegar na innym. Zazwyczaj należy upewnić się, że instancje mają różne wartości "/id" (patrz wyżej), aby ustawienia mogły być konfigurowane niezależnie dla każdej instancji.
+
+# Dziennik zdarzeń
+OnlyT przechowuje dziennik zdarzeń (prosty plik tekstowy), który może być użyteczny, jeśli napotkasz problemy. Dziennik jest przechowywany w folderze Documenty\OnlyT\ Logs.
