@@ -80,3 +80,13 @@ Adres URL zegara internetowego jest wyświetlany wraz z odpowiednim kodem QR.
 **Czas do rozpoczęcia** => **Powiększenie** - określ wielkość panelu odliczania czasu do rozpoczęcia zebrania.
 
 **Czas do rozpoczęcia** => **Pokaż ramkę** - zaznacz to pole, aby ustawić ramkę panelu odliczania czasu do rozpoczęcia zebrania (z ramką i stopniowanym tłem).
+
+**Czas do rozpoczęcia** => **Wprowadź czas rozpoczęcia** - określ godziny rozpoczęcia spotkań (1 wpis w linii). Odliczanie rozpoczyna się automatycznie.
+
+**Różne ustawienia => **Zezwalaj na stoper** - zaznaczenie tego pola umożliwić użytkownikowi przełączanie się między odliczaniem automatycznym a odliczaniem w głównym oknie (klikając małą strzałkę w prawym dolnym rogu panelu timera).
+
+**Różne ustawienia => **Zawsze na wierzchu** - zaznaczenie tego pola zezwala oknu OnlyT na pozostawanie ponad innymi otwartymi oknami różnych aplikacji. Jeśli wyświetlane jest okno multimediów OnlyT automatycznie przyjmuje tryb "zawsze na wierzchu", aby zapobiec zablokowaniu okna multimediów.
+
+**Różne ustawienia** => **Poziom logowania** - umożliwia odpowiedni poziom rejestrowania (domyślnie jest to "Informacje"). OnlyT zapisuje niektóre informacje diagnostyczne do pliku w folderze Documenty\OnlyT\Logs. Może to być przydatne, jeśli napotkasz problemy. Podczas diagnozowania problemów należy używać tylko opcji "Szczegóły" i "Informacje diagnostyczne".
+
+**Różne ustawienia** => **Język** - pozwala na wybór języka interfejsu użytkownika. Po zmianie języka należy  zamknąć i ponownie uruchomić OnlyT.
