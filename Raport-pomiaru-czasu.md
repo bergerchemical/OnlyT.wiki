@@ -1,0 +1,8 @@
+Na życzenie OnlyT może wygenerować szczegółowy raport czasowy dla standardowych zebrań w tygodniu i w weekendy a także podsumowanie godzin spotkań po zapisaniu kilku tygodni danych o czasie trwania zebrań.
+
+Aktywuj funkcję, wybierając opcję "Generuj raporty" w Ustawienia => Tryb automatyczny.
+
+Raporty są tworzone na końcu spotkania i przechowywane w folderze Dokumenty\OnlyT\TimingReports.
+
+Pamiętaj, że OnlyT używa heurystyki do określenia, czy wartości taktowania odpowiadają wartościom rzeczywistego harmonogramu spotkań, więc nie zdziw się, jeśli nie wygenerujesz raportu z testu!
+
