@@ -21,26 +21,17 @@
 
 **O**: Nie
 
+## Muzyka w tle
+**P** Czy OnlyT może odtwarzać muzykę w tle?
 
-**P**
-**O**
+**O** Nie. Najlepiej użyj ddo tego aplikacji JW Library - ma funkcję odtwarzania muzyki.
 
+## Folder raportu czasu trwania zebrania
+**P** Czy można zmienić lokalizację pliku raportu?
 
-**P**
-**O**
+**O** Nie. Jeśli musisz zmienić lokalizację, rozważ użycie dowiązania symbolicznego Windows. Innym rozwiązaniem może być dysku w chmurze, aby automatycznie zsynchronizować zawartość odpowiedniego folderu albo ręczne kopiowanie pliku.
 
+## Obraz w obrazie (kilka powiązanych pytań)
+**P** Czy mogę wyświetlić timer w małej sekcji innego monitora? Czy mogę wyświetlać zawartość multimedialną z innej aplikacji w części timera? Czy mogę wyświetlać multimedia na ekranie timera i powracać do timera po zamknięciu nośnika?
 
-**P**
-**O**
-
-
-**P**
-**O**
-
-
-**P**
-**O**
-
-
-**P**
-**O**
+**O** Zaawansowane przełączanie zawartości monitora najlepiej realizować za pomocą przełączników sprzętowych lub oprogramowania, takiego jak OBS.
