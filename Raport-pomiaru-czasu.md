@@ -9,7 +9,6 @@ Pamiętaj, że OnlyT używa heurystyki do określenia, czy wartości taktowania 
 ## Przykład
 
 Raporty są generowane w formacie PDF. Poniżej znajduje się przykład raportu czasu trwania zebrania w tygodniu tygodnia i historycznego podsumowania:
-![](https://onedrive.live.com/?cid=6A7173822AA1B6E7&id=6A7173822AA1B6E7%2116443&parId=root&o=OneUp)
 ![](https://onedrive.live.com/?cid=6A7173822AA1B6E7&id=6A7173822AA1B6E7%2116442&parId=root&o=OneUp)
 
 
