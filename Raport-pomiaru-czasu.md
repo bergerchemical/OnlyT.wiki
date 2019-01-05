@@ -6,3 +6,7 @@ Raporty są tworzone na końcu spotkania i przechowywane w folderze Dokumenty\On
 
 Pamiętaj, że OnlyT używa heurystyki do określenia, czy wartości taktowania odpowiadają wartościom rzeczywistego harmonogramu spotkań, więc nie zdziw się, jeśli nie wygenerujesz raportu z testu!
 
+## Przykład
+
+Raporty są generowane w formacie PDF. Poniżej znajduje się przykład raportu czasu trwania zebrania w tygodniu tygodnia i historycznego podsumowania:
+
